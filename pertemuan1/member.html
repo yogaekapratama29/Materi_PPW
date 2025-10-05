@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shop</title>
+    <style>
+        #header{
+            float: left;
+            width: 100%;
+            background: #16128a;
+            height: 100px;
+            text-align: center;
+            color: white;
+            line-height: 100px;
+            font-size: 24px;
+        }
+        #menu{
+            float: left;
+            width: 100%;
+            background: rgb(196, 192, 192);
+            height: auto;
+            text-align: center;
+            padding: 10px;
+        }
+        #menu a{
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #000;
+        }
+        #l-side{
+            float: left;
+            width: 20%;
+            background: #128a64;
+            min-height: 400px;
+            text-align: center;
+            color: white;
+        }
+        #content{
+            float: left;
+            width: 60%;
+            background: #126a8a;
+            min-height: 400px;
+            padding: 20px;
+            color: white;
+        }
+        #r-side{
+            float: left;
+            width: 20%;
+            background: #6c8a12;
+            min-height: 400px;
+            text-align: center;
+            color: white;
+        }
+        #footer{
+            float: left;
+            width: 100%;
+            background: #8a1274;
+            height: 100px;
+            text-align: center;
+            color: white;
+            line-height: 100px;
+        }
+        table td{
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div id="header">Online Shop - Registrasi Member</div>
+    <div id="menu">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="member.html">Member</a>
+        <a href="registrasi.html">Registrasi</a>
+    </div>
+    <div id="l-side">Populer</div>
+    <div id="content">
+        <h3 style="text-align: center;">Form Registrasi Member</h3>
+        <form>
+            <table>
+                <tr>
+                    <td>Nama Lengkap</td><td>:</td>
+                    <td><input type="text" name="nama" required></td>
+                </tr>
+                <tr>
+                    <td>Email</td><td>:</td>
+                    <td><input type="email" name="email" required></td>
+                </tr>
+                <tr>
+                    <td>No. HP</td><td>:</td>
+                    <td><input type="text" name="no_hp" required></td>
+                </tr>
+                <tr>
+                    <td>Alamat</td><td>:</td>    
+                    <td><textarea name="alamat" required></textarea></td>
+                </tr>
+                <tr>
+                    <td>Username</td><td>:</td>
+                    <td><input type="text" name="username" required></td>
+                </tr>
+                <tr>
+                    <td>Password</td><td>:</td>
+                    <td><input type="password" name="password" required></td>
+                </tr>
+                <tr>
+                    <td></td><td></td>
+                    <td>
+                        <input type="submit" value="Daftar">
+                        <input type="reset" value="Batal">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+    <div id="r-side">Advertise</div>
+    <div id="footer">© 2025 Online Shop</div>
+</body>
+</html>

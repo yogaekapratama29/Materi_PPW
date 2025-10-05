@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shop</title>
+    <style>
+        #header{
+            float: left;
+            width: 100%;
+            background: #16128a;
+            height: 100px;
+            text-align: center;
+            color: white;
+        }
+        #menu{
+            float: left;
+            width: 100%;
+            background: rgb(196, 192, 192);
+            height: auto;
+            text-align: center;
+            color: white;
+        }
+        #l-side{
+            float: left;
+            width: 20%;
+            background: #128a64;
+            min-height: 400px;
+            text-align: center;
+            color: white;
+        }
+        #content{
+            float: left;
+            width: 60%;
+            background: #126a8a;
+            min-height: 400px;
+            text-align: left;
+            color: white;
+        }
+        #r-side{
+            float: left;
+            width: 20%;
+            background: #6c8a12;
+            min-height: 400px;
+            text-align: center;
+            color: white;
+        }
+        #footer{
+            float: left;
+            width: 100%;
+            background: #8a1274;
+            height: 100px;
+            text-align: center;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div id="header">Header</div>
+    <div id="menu">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="member.html">Member</a>
+        <a href="registrasi.html">registrasi</a>
+    </div>
+    <div id="l-side">Populer</div>
+    <div id="content">
+        <h3 style="text-align: center;">Form registrasi</h3>
+        <table>
+            <form>
+            <tr>
+                <td>Nama Lengkap</td><td>:</td>
+                <td><input type="text" name="nama" ></td></tr>
+            <tr>
+                <td>TTL</td><td>:</td>
+                <td><input type="text" name="tempat" id=""><input type="date" name="nama" ></td></tr>
+            <tr>
+                <td>Alamat</td><td>:</td>    
+                <td><textarea name="alamat" id=""></textarea></td>
+            </tr>
+            <tr>
+                <td>JK</td><td>:</td>
+                <td><input type="radio" name="L">Laki-Laki
+                    <input type="radio" name="P" >Perempuan
+            </tr>
+            <tr>
+                <td>Agama</td><td>:</td>
+                <td><select name="agama" >
+                    <option value="islam">Islam</option>
+                    <option value="kristen">Kristen</option>
+                    <option value="katolik">katolik</option>
+                    <option value="Hindu">Hindu</option>
+                    <option value="Budha">Budha</option>
+                    <option value="Konghucu">Konghucu</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td>Hobi</td><td>:</td>
+                <td><input type="checkbox" name="hobi" value="mancing">Mancing
+                    <input type="checkbox" name="hobi" value="masak">Masak
+                    </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td></td>
+                <td><input type="submit" value="Simpan" name="simpan">
+                    <input type="reset" value="Reset" name="reset">
+                </td>
+            </tr>
+            </form>
+        </table>
+
+    </div>
+    <div id="r-side">Advertise</div>
+    <div id="footer">Footer</div>
+</body>
+</html>

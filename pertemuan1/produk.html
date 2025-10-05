@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shop</title>
+    <style>
+        #header{
+            float: left;
+            width: 100%;
+            background: #16128a;
+            height: 100px;
+            text-align: center;
+            color: white;
+        }
+        #menu{
+            float: left;
+            width: 100%;
+            background: rgb(196, 192, 192);
+            height: auto;
+            text-align: center;
+            color: white;
+        }
+        #l-side{
+            float: left;
+            width: 20%;
+            background: #128a64;
+            min-height: 400px;
+            text-align: center;
+            color: white;
+        }
+        #content{
+            float: left;
+            width: 60%;
+            background: #126a8a;
+            min-height: 400px;
+            text-align: left;
+            color: white;
+        }
+        #r-side{
+            float: left;
+            width: 20%;
+            background: #6c8a12;
+            min-height: 400px;
+            text-align: center;
+            color: white;
+        }
+        #footer{
+            float: left;
+            width: 100%;
+            background: #8a1274;
+            height: 100px;
+            text-align: center;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div id="header">Header</div>
+    <div id="menu">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="member.html">Member</a>
+        <a href="registrasi.html">registrasi</a>
+    </div>
+    <div id="l-side">Kategori</div>
+    <div id="content">
+        <h3 style="text-align: center;">Form Pemesanan Produk</h3>
+        <form>
+            <table>
+                <tr>
+                    <td>Nama Produk</td><td>:</td>
+                    <td><input type="text" name="produk" value="Nama Produk Contoh" readonly></td>
+                </tr>
+                <tr>
+                    <td>Jumlah</td><td>:</td>
+                    <td><input type="number" name="jumlah" min="1" value="1"></td>
+                </tr>
+                <tr>
+                    <td>Nama Pembeli</td><td>:</td>
+                    <td><input type="text" name="nama" required></td>
+                </tr>
+                <tr>
+                    <td>Alamat Pengiriman</td><td>:</td>
+                    <td><textarea name="alamat" required></textarea></td>
+                </tr>
+                <tr>
+                    <td>No. Telepon</td><td>:</td>
+                    <td><input type="tel" name="telepon" required></td>
+                </tr>
+                <tr>
+                    <td>Metode Pembayaran</td><td>:</td>
+                    <td>
+                        <select name="pembayaran" required>
+                            <option value="transfer">Transfer Bank</option>
+                            <option value="cod">Cash on Delivery (COD)</option>
+                            <option value="ewallet">E-Wallet</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td></td><td></td>
+                    <td>
+                        <input type="submit" value="Pesan Sekarang">
+                        <input type="reset" value="Batal">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+    <div id="r-side">Promo</div>
+    <div id="footer">© 2025 Online Shop</div>
+</body>
+</html>
